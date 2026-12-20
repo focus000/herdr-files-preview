@@ -1,5 +1,7 @@
 # herdr-files-preview
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A [Herdr](https://herdr.dev) mod: Herdr's Files panel with Quick Look-style previews, for files on this Mac and on your other machines.
 
 ![Files Preview](preview.png)
@@ -49,4 +51,4 @@ Built on the `files` mod shipped with [herdr-app](https://github.com/herdrdev/he
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+MITNC-1.0 (`LICENSE`). See [LICENSE](LICENSE) and [NOTICE](NOTICE).
