@@ -51,4 +51,4 @@ Built on the `files` mod shipped with [herdr-app](https://github.com/herdrdev/he
 
 ## License
 
-MITNC-1.0 (`LICENSE`). See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+This project is licensed under MITNC-1.0 (`LICENSE`). Portions derived from Apache-2.0 upstream code remain under Apache-2.0; see [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0) and [NOTICE](NOTICE).
