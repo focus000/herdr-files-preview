@@ -5,3 +5,7 @@ mods/files-preview is derived from the "files" mod shipped with herdr-app
 (https://github.com/herdrdev/herdr-app), licensed under the Apache License 2.0.
 The right-click menu follows the pattern of files-open-with in
 VladTemp27/herdr-orca (Apache License 2.0).
+
+The Apache License 2.0 text for those upstream portions is in
+LICENSE-APACHE-2.0. This project's own code is licensed under MITNC-1.0
+(see LICENSE).
